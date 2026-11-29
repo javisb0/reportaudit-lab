@@ -1,8 +1,8 @@
 # Laboratorio 1 — Bitácora de auditoría de la cadena de suministro
 
-- **Autor/a:** ESCRIBE_AQUÍ_TU_NOMBRE_Y_APELLIDOS
-- **Repositorio:** https://github.com/TU-USUARIO/reportaudit-lab
-- **Sistema operativo y versión de Python usados:**
+- **Autor/a:** Javier Sarabia Bernal
+- **Repositorio:** https://github.com/javisb0/reportaudit-lab
+- **Sistema operativo y versión de Python usados:*Windows 11 Python 3.14.4*
 
 > Completa cada sección en el momento en que la guía te lo pide, no al final.
 > Una bitácora escrita "de memoria" al terminar no sirve como evidencia.
@@ -39,8 +39,7 @@ llegues a la parte correspondiente.
 | H5 Clave de API escrita en el código |  |  |  |  |  |  |  |
 | H6 Contraseña SMTP escrita en el código |  |  |  |  |  |  |  |
 
-**Conclusión de la matriz** (Parte K): ¿alguna herramienta lo detectó todo? ¿Qué
-te dice eso sobre depender de una sola herramienta?
+**Conclusión de la matriz** (Parte K): ¿alguna herramienta lo detectó todo? ¿Qué te dice eso sobre depender de una sola herramienta?
 
 ---
 
@@ -61,8 +60,7 @@ te dice eso sobre depender de una sola herramienta?
 |---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |
 
-**Comparación con Dependabot** (Parte H): ¿las alertas coinciden con Grype? Explica
-cualquier diferencia.
+**Comparación con Dependabot** (Parte H): ¿las alertas coinciden con Grype? Explica cualquier diferencia.
 
 **Documento VEX:** copia `plantillas/reportaudit.openvex.json` a
 `docs/evidencias/`, rellénalo, enlázalo aquí y resume en una frase la
