@@ -95,3 +95,47 @@ justificación.
 10.
 11.
 12.
+---
+## Bloque final — Publicar y demostrar (Partes O–T)
+### O. Secretos en el historial (Gitleaks)
+| Escaneo | Comando | N.º de hallazgos | Commit(s) donde aparecen |
+|---|---|---|---|
+| Código actual, reglas por defecto | `gitleaks dir app` | | |
+| Historial, reglas por defecto | `gitleaks git .` | | |
+| Historial, con regla propia | `gitleaks git . -c .gitleaks.toml` | | |
+| Historial, tras .gitleaksignore | `gitleaks git . -c .gitleaks.toml` | | |
+¿Por qué el código actual está limpio y el historial no? ¿Qué medida de la Parte M cierra el riesgo
+y cuál no lo cierra?
+### P. Puertas obligatorias en main
+| Check | ¿Exigido en main? | Resultado en el PR de prueba (test/puerta-sca) |
+|---|---|---|
+| SAST - SonarQube Cloud | | |
+| SAST - CodeQL | | |
+| SCA - pip-audit | | |
+| Secretos - Gitleaks | | |
+### Q. Divulgación coordinada (simulacro)
+- Informe recibido de (usuario de GitHub):
+- Identificador del borrador de aviso (GHSA-…):
+- Severidad y vector CVSS:
+- CWE:
+- Versiones afectadas / versión corregida:
+### R. Versión 1.0.0 verificable
+| Comprobación | Comando | Resultado |
+|---|---|---|
+| Huellas SHA-256 | `sha256sum -c SHA256SUMS` | |
+| Procedencia (SLSA) | `gh attestation verify reportaudit-1.0.0.tar.gz --repo …` | |
+| SBOM atestado | `gh attestation verify … --predicate-type https://cyclonedx.org/bom` | |
+| Archivo alterado | `gh attestation verify alterado.tar.gz --repo …` | |
+### S. Madurez (OpenSSF Scorecard)
+| Check | Puntuación (0–10) | Qué la explica |
+|---|---|---|
+| Puntuación global | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+### T. Expediente de evidencias
+Ver `docs/cra/expediente-evidencias.md`.
+Compara el expediente con tu respuesta B5 de la Práctica 2: ¿qué evidencia imaginaste que ahora
+existe de verdad, y cuál sigue sin existir?
